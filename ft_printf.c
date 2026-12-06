@@ -20,12 +20,20 @@ int convert(va_list point, char c)
 		return(ft_putstr(va_arg(point, char *)));
 	else if(c == 'i'|| c == 'd') 
 		return(ft_putnbr(va_arg(point, int)));
-	else if ()
+	else if (c == 'u')
+		return(ft_putnbr_base(va_arg(point, unsigned int), "0123456789"));
+	else if (c == 'x')
+		return(ft_putnbr_base(va_arg(point, unsigned int), "0123456789abcdef"));
+	else if (c == 'X')
+		return(ft_putnbr_base(va_arg(point, unsigned int), "0123456789ABCDEF"));
+	else if (c == 'p')
+		return(ft_putptr(va_arg(point, void *)));
 	else if (c == '%')
 		return(ft_putchar('%'));
 	else 
 	return(0);
 }
+# include <stdio.h>
 int	ft_printf(const char *format, ...)
 {
 	va_list point;
@@ -53,4 +61,10 @@ int	ft_printf(const char *format, ...)
 	}
 	va_end(point);
 	return(count);
+}
+
+int main()
+{
+	ft_printf("%p\n", "lucas1");
+	printf("%p\n", "lucas");
 }

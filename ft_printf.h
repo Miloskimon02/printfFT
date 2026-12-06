@@ -15,9 +15,15 @@
 
 # include <stdarg.h>
 # include <unistd.h>
+# include <stdlib.h>
+
 
 int	ft_printf(const char *format, ...);
-int putchar(int c);
+int ft_putchar(int c);
+int	ft_putnbr_base(unsigned long n, char *base);
+int ft_putnbr(int n);
 int ft_putstr(char *s);
+int	ft_putptr(void *ptr);
+size_t	ft_strlen(const char *s);
 
 #endif
