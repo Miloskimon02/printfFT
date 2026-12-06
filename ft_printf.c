@@ -18,6 +18,12 @@ int convert(va_list point, char c)
 		return(ft_putchar(va_arg(point, int)));
 	else if(c == 's')
 		return(ft_putstr(va_arg(point, char *)));
+	else if(c == 'i'|| c == 'd') 
+		return(ft_putnbr(va_arg(point, int)));
+	else if ()
+	else if (c == '%')
+		return(ft_putchar('%'));
+	else 
 	return(0);
 }
 int	ft_printf(const char *format, ...)
@@ -38,7 +44,7 @@ int	ft_printf(const char *format, ...)
 			write(1, &format[i], 1);
 			count++;
 		}
-		else
+		else if(format[i + 1])
 		{
 			count += convert(point, format[i + 1]);
 			i++;
