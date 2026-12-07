@@ -62,9 +62,10 @@ int	ft_printf(const char *format, ...)
 	va_end(point);
 	return(count);
 }
-
+/*
 int main()
 {
 	ft_printf("%p\n", "lucas1");
 	printf("%p\n", "lucas");
 }
+*/
