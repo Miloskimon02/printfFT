@@ -36,13 +36,6 @@ make fclean # removes object files and libftprintf.a
 make re     # fclean + all
 ```
 
-### Usage
-
-```bash
-cc main.c -L. -lftprintf -o test
-./test
-```
-
 ## Algorithm and data structures
 
 ### Overview
